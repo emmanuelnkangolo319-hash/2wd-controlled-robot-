@@ -1,4 +1,4 @@
-# 2wd-controlled-robot-
+# *Robo Genesis*
 This is a 2 wheeled robot that is built for emergency, but for now it basic funcions are to move and send camera feed.
 
 This build is probably going to take alot out of me, but i think it is possible.
@@ -47,7 +47,7 @@ the onshape link:
 (if you are unable to click on the link, just copy and paste it into your web browser)
 
 
-Ok, so i basically updated everything, from the electronics, to the 3d model. And the new name is *Robo Genisis*.
+Ok, so i basically updated everything, from the electronics, to the 3d model. 
 
 **The New 3d Model:**
 
@@ -71,6 +71,14 @@ Ok, so i basically updated everything, from the electronics, to the 3d model. An
 
 These changes were made mainly because i added some more features. I also did this for the aesthetics, I hope you like it.
 
+
 **Features:**
-- 
+- Autonomous driving
+- Auto following
+- Knows the difference between a person looking fine, and not fine
+- Takes videos
+- Fully local, no cloud
+- Lights up automatically when in a dark room
+
+Im planning to add another one where you follow it for directions, but im not pro like that yet.
 
