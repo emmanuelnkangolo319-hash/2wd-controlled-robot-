@@ -2,14 +2,14 @@ Component,Quantity,Price (EUR),Source / Link
 3D print,1,27.00,https://www.printlegion.com/custom-project
 PCB,1,4.00,https://jlcpcb.com/es
 Seeed Studio XIAO ESP32S3 Sense (with OV2640),1,37.79,https://www.aliexpress.com (Dianying Technology Store)
-9V Rechargeable Battery (2PCS),1,15.99,https://www.aliexpress.com/item/1005013447064937.html
+9V Rechargeable Battery,2,15.99,https://www.aliexpress.com/item/1005013447064937.html
 Geared motors (3.79 EUR each),2,7.58,https://www.aliexpress.com/item/1005007805394977.html
 3.7V 500mAh LiPo Battery,1,6.09,https://www.aliexpress.com (Battery-lucky Store)
-Caster wheel (4pcs),1,4.63,https://www.aliexpress.com/item/1005004896251880.html
+Caster wheel,4,4.63,https://www.aliexpress.com/item/1005004896251880.html
 Lead-Free Solder Wire (20g 1.0mm),1,3.99,https://www.aliexpress.com (PXAN Store)
 IR receiver and transmitter,1,2.55,https://www.aliexpress.com/item/1005009312621318.html
-RGB LED Ring,1,2.26,https://www.aliexpress.com (PENGHEKEJI Store)
-Motor driver (L293D 5pcs),1,2.22,https://www.aliexpress.com/item/1005010400118009.html
+RGB LED Ring (neopixel),1,2.26,https://www.aliexpress.com (PENGHEKEJI Store)
+Motor driver (L293D),5,2.22,https://www.aliexpress.com/item/1005010400118009.html
 Header Pins (10-Pair Kit),1,1.69,https://www.aliexpress.com (Glintdeer Store)
 Double sided tape,1,1.40,https://www.aliexpress.com/item/1005006926453576.html
 AliExpress Shipping (After -1.83€ discount),1,6.27,AliExpress Cart Summary
