@@ -1,9 +1,8 @@
 # *Robo Genesis*
-This is a 2 wheeled robot that is built for emergency, but for now it basic funcions are to move and send camera feed.
+This is a 2 wheeled robot that is meant to protect you in the non-heroic ways.
 
 This build is probably going to take alot out of me, but i think it is possible.
-Im doing this because after watching countless videos of firefighters talking to traumatized citizen, they cant get real numbers, like how many people are still inside, in which rooms, if they had these numbers, it would decrease the risk in those operations
-
+Im doing this because of 2 thing. The first thing is to make sure that childern are always supervised, since alot of children mysteriously go missing every day. The second reason is to protect people from being falsely acused, people are jailed for stuff the werent even apart of. I want people to have access to footage of what they do, but I want only them to have that info. And I aslo want people to know that the ai thats watching them is fully theirs, not some companys that is stealing your information.
 
 **The electronics:**
 
