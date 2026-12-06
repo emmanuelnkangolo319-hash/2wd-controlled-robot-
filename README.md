@@ -5,7 +5,7 @@ This build is probably going to take alot out of me, but i think it is possible.
 Im doing this because after watching countless videos of firefighters talking to traumatized citizen, they cant get real numbers, like how many people are still inside, in which rooms, if they had these numbers, it would decrease the risk in those operations
 
 
-The electronics:
+**The electronics:**
 
 <img width="1915" height="794" alt="Screenshot 2026-09-03 231156" src="https://github.com/user-attachments/assets/7e69c15a-b1d7-49ab-8192-0df0163d46de" />
 
@@ -22,11 +22,11 @@ Getting the pcb is optional, but i will add it to the bom.csv file with the perf
 The part that im scared will fail, is the ir sensors. I found out that the range of these things is about 10 meters which is good, but while simulating this in Tinkercad, it was slow, im hoping that its just software problems on Tinkercads side.
 
 
-The 3d model before:
+**The 3d model before:**
 
 <img width="1162" height="702" alt="Screenshot 2026-09-04 101824" src="https://github.com/user-attachments/assets/f05f5ab8-e9f8-4553-8a7b-c0d5528dd12b" />
 
-The 3d model after:
+**The 3d model after:**
 
 <img width="552" height="331" alt="Screenshot 2026-10-10 194544" src="https://github.com/user-attachments/assets/6995fad0-943f-4b89-95a7-fb3861976b49" />
 
@@ -43,16 +43,34 @@ If you want to install the .step file please download the 2wd robot assembly.zip
 
 
 the onshape link:
-https://cad.onshape.com/documents/f42b43e04c4ad61b668f94ef/w/0c0e8b55c16ce46e2c956fe2/e/7b67a350074c013e1080d5fa?renderMode=0&uiState=6aca5459fa34469a809cf6e1
+[https://cad.onshape.com/documents/f42b43e04c4ad61b668f94ef/w/0c0e8b55c16ce46e2c956fe2/e/7b67a350074c013e1080d5fa?renderMode=0&uiState=6aca5459fa34469a809cf6e1]
 (if you are unable to click on the link, just copy and paste it into your web browser)
 
-Build plan:
-this section will cover how to build this, i will show a video soon(please go to 3d model/Assembly 1 for more info).
-1. Sand the wheels down, both the insides and outsides
-2. Brush on one thin layer of epoxy resin on the outside of the wheels
-3. Place your carbon fiber sheets on the outside of the wheels where you applied the epoxy
-4. Add one more layer of epoxy on top and check the kit to see how long it should cure
-5. After letting it cure. in the insides of the wheels, add some glue(super glue/hot glue). Then carfully put the foam inside, trying to go from the center to the edges of the wheel
-6. last part will be showing you how to put the electronics in, and the foam for shock absorption
 
-Updating soon.. bye for now
+Ok, so i basically updated everything, from the electronics, to the 3d model. And the new name is *Robo Genisis*.
+
+**The New 3d Model:**
+
+
+
+<img width="473" height="308" alt="Screenshot 2026-12-06 155243" src="https://github.com/user-attachments/assets/29fa021d-1864-4316-8e53-885a9ab7c743" />
+
+<img width="545" height="358" alt="Screenshot 2026-12-06 155257" src="https://github.com/user-attachments/assets/81396958-bf61-442c-be03-c8e9b68ce02c" />
+
+
+**The new Electronics:**
+
+
+
+<img width="450" height="336" alt="Screenshot 2026-12-05 143747" src="https://github.com/user-attachments/assets/ee725901-c128-480f-929b-55740e1785b0" />
+
+<img width="494" height="365" alt="Screenshot 2026-12-05 183143" src="https://github.com/user-attachments/assets/facfc0fe-8091-45e1-95dc-730848ec6cfb" />
+
+<img width="418" height="341" alt="Screenshot 2026-12-05 154622" src="https://github.com/user-attachments/assets/7a9bb441-6f11-41fb-a72f-eb12b3444293" />
+
+
+These changes were made mainly because i added some more features. I also did this for the aesthetics, I hope you like it.
+
+**Features:**
+- 
+
